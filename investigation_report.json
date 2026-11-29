@@ -1,0 +1,232 @@
+{
+    "generated_at": "29/11/26 12:40",
+    "firewall_total": 894,
+    "auth_total": 478,
+    "firewall_allowed": 523,
+    "firewall_blocked": 371,
+    "login_success": 313,
+    "login_failed": 165,
+    "top_firewall_src_ips": [
+        {
+            "ip": "203.0.113.55",
+            "count": 79
+        },
+        {
+            "ip": "198.51.100.77",
+            "count": 30
+        },
+        {
+            "ip": "203.0.113.77",
+            "count": 25
+        },
+        {
+            "ip": "203.0.113.90",
+            "count": 20
+        },
+        {
+            "ip": "192.168.1.23",
+            "count": 17
+        },
+        {
+            "ip": "192.168.1.40",
+            "count": 16
+        },
+        {
+            "ip": "192.168.1.22",
+            "count": 16
+        },
+        {
+            "ip": "192.168.1.17",
+            "count": 16
+        },
+        {
+            "ip": "192.168.1.16",
+            "count": 16
+        },
+        {
+            "ip": "192.168.1.19",
+            "count": 13
+        }
+    ],
+    "top_auth_src_ips": [
+        {
+            "ip": "198.51.100.23",
+            "count": 46
+        },
+        {
+            "ip": "203.0.113.55",
+            "count": 20
+        },
+        {
+            "ip": "203.0.113.77",
+            "count": 18
+        },
+        {
+            "ip": "10.0.0.25",
+            "count": 12
+        },
+        {
+            "ip": "192.168.1.27",
+            "count": 11
+        },
+        {
+            "ip": "192.168.1.11",
+            "count": 10
+        },
+        {
+            "ip": "10.0.0.19",
+            "count": 10
+        },
+        {
+            "ip": "192.168.1.20",
+            "count": 10
+        },
+        {
+            "ip": "10.0.0.16",
+            "count": 10
+        },
+        {
+            "ip": "192.168.1.13",
+            "count": 9
+        }
+    ],
+    "top_ports": [
+        {
+            "port": 443,
+            "count": 105
+        },
+        {
+            "port": 8080,
+            "count": 100
+        },
+        {
+            "port": 80,
+            "count": 93
+        },
+        {
+            "port": 993,
+            "count": 90
+        },
+        {
+            "port": 123,
+            "count": 87
+        },
+        {
+            "port": 53,
+            "count": 85
+        },
+        {
+            "port": 445,
+            "count": 85
+        },
+        {
+            "port": 22,
+            "count": 81
+        },
+        {
+            "port": 587,
+            "count": 79
+        },
+        {
+            "port": 3389,
+            "count": 77
+        }
+    ],
+    "targeted_accounts": [
+        {
+            "user": "admin",
+            "failed_attempts": 53
+        },
+        {
+            "user": "svc_backup",
+            "failed_attempts": 28
+        },
+        {
+            "user": "root",
+            "failed_attempts": 15
+        },
+        {
+            "user": "bob",
+            "failed_attempts": 14
+        },
+        {
+            "user": "carol",
+            "failed_attempts": 14
+        },
+        {
+            "user": "david",
+            "failed_attempts": 12
+        },
+        {
+            "user": "alice",
+            "failed_attempts": 12
+        },
+        {
+            "user": "administrator",
+            "failed_attempts": 9
+        },
+        {
+            "user": "student",
+            "failed_attempts": 7
+        },
+        {
+            "user": "",
+            "failed_attempts": 1
+        }
+    ],
+    "malformed_lines": {
+        "firewall": 5,
+        "auth": 41
+    },
+    "risks_findings": [
+        {
+            "ip": "203.0.113.90",
+            "risk_level": "HIGH",
+            "firewall_hits": 20,
+            "auth_hits": 0,
+            "total_hits": 20
+        },
+        {
+            "ip": "203.0.113.77",
+            "risk_level": "HIGH",
+            "firewall_hits": 25,
+            "auth_hits": 18,
+            "total_hits": 43
+        },
+        {
+            "ip": "198.51.100.77",
+            "risk_level": "HIGH",
+            "firewall_hits": 30,
+            "auth_hits": 0,
+            "total_hits": 30
+        },
+        {
+            "ip": "203.0.113.55",
+            "risk_level": "HIGH",
+            "firewall_hits": 79,
+            "auth_hits": 20,
+            "total_hits": 99
+        },
+        {
+            "ip": "198.51.100.23",
+            "risk_level": "HIGH",
+            "firewall_hits": 1,
+            "auth_hits": 46,
+            "total_hits": 47
+        },
+        {
+            "ip": "198.51.100.18",
+            "risk_level": "MEDIUM",
+            "firewall_hits": 3,
+            "auth_hits": 1,
+            "total_hits": 4
+        },
+        {
+            "ip": "203.0.113.12",
+            "risk_level": "LOW",
+            "firewall_hits": 1,
+            "auth_hits": 0,
+            "total_hits": 1
+        }
+    ]
+}
